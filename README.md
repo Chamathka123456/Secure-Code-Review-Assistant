@@ -139,5 +139,6 @@ Cybersecurity & Software Development Enthusiast
 
 ## ⭐ License
 
-This project is open-source and intended for **educatio
+This project is open-source and intended for educational and professional use.
+
 
